@@ -1,0 +1,25 @@
+# ===== 敏感配置（API Key）=====
+.env
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# ===== uv 虚拟环境 =====
+uv\.venv/
+
+# ===== 项目运行时数据 =====
+chroma_db/
+logs/
+*.log
+md5.text
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp*
